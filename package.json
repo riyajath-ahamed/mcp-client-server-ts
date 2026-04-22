@@ -1,0 +1,23 @@
+{
+  "name": "mcp-education",
+  "version": "1.0.0",
+  "description": "Educational MCP client and server in TypeScript",
+  "type": "module",
+  "scripts": {
+    "server": "npx tsx server/index.ts",
+    "client": "npx tsx client/index.ts",
+    "demo": "npx tsx client/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2"
+  }
+}
